@@ -5,6 +5,7 @@
 - Improved: [#26791] Cheat date can be set via text input.
 - Improved: [#26791] Tile inspector coordinates can be set via text input.
 - Improved: [#26791] Ride window train and car counts can be set via text input.
+- Improved: [#26791] Ride window operation values can be set via text input.
 - Improved: [#27507] Reduce image fragmentation, making hitting the maximum image limit way less likely in long play sessions.
 
 0.5.8 (2026-12-06)
